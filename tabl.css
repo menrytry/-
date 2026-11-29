@@ -1,0 +1,45 @@
+/* Базовые настройки для всей таблицы */
+table {
+    width: 100%;
+    border-collapse: collapse; /* убирает двойные границы между ячейками */
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); /* лёгкая тень вокруг таблицы */
+    border-radius: 12px; /* скругление углов всей таблицы */
+    overflow: hidden; /* чтобы скругление работало */
+}
+
+/* Стили для шапки таблицы (thead) */
+thead tr {
+    background-color: #2c3e50; /* тёмно-синий фон */
+    color: #ffffff; /* белый текст */
+    text-align: left;
+}
+
+th, td {
+    padding: 14px 16px; /* отступы внутри ячеек — чтобы текст не прилипал к краям */
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* тонкая линия между строками */
+}
+
+/* Убираем нижнюю границу у последней строки */
+tbody tr:last-of-type {
+    border-bottom: 2px solid #2c3e50;
+}
+
+/* Чередование цветов строк (зебра) — делает таблицу читаемой */
+tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+tbody tr:nth-of-type(odd) {
+    background-color: #ffffff;
+}
+
+/* Эффект при наведении на строку */
+tbody tr:hover {
+    background-color: #e8f4fd;
+    cursor: default;
+    transform: scale(1.002); /* лёгкое увеличение строки */
+    transition: all 0.2s ease;
+}
